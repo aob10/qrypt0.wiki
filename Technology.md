@@ -1,0 +1,1 @@
+The plaintext is encrypted by GPG using an AES256 blockcipher and authenticated by a hash based message authentication code HMAC. It is secure for the user to enter the same key for both encryption and authentication since another hash derivation makes sure that the two keys for the blockcipher and for the HMAC always differ.
