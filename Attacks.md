@@ -1,0 +1,4 @@
+- Evil maid attack. An attacker with physical access to the isolated machine can install malware to establish a side channel in the QR code or a conventional side channel like sound or flashing lights. 
+- A denial of service attack on the connected machine can be launched in order to get the user to switch to a less secure system. 
+- RF emissions can be used for a side-channel attack. 
+- The cipher itself can be attacked.
