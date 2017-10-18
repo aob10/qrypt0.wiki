@@ -1,4 +1,4 @@
-## Advantages
+
 
 - qrypt0 offers effective protection against remotely injected malware which can circumvent the encryption and leak the plaintext before it is encrypted. 
 - qrypt0 reduces message security to the physical security of the isolated machine. This physical security is required to exclude locally injected malware. 
