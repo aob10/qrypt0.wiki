@@ -4,8 +4,8 @@
 - Set the contents of the file messageCounter to 0 when the key is changed.
 - Start program with `./isolatedM`
 - Choose between three options: encrypt, decrypt and quit.
-- For encryption, move the plaintext file into this directory.
-- For decryption, note that the plaintextfile is displayed on standard output and then immediately erased after decryption. Only the ciphertext of the message is retained on secondary storage in the directory `cipherTextReceived`. 
+- For encryption, move the plaintext file into this directory. Note that the plaintext file will be erased after encryption and only the ciphertext retained in the directory `cipherTextSent`. 
+- After decryption, the plaintextfile is displayed on standard output and then immediately erased. Only the ciphertext of the message is retained on secondary storage in the directory `cipherTextReceived`. 
 - For both, note that the key is echoed on screen when typed in.  
 
 
