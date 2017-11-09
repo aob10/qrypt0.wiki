@@ -36,5 +36,5 @@ Ciphertext format:
 
     `... =YksV                                                           `
 
-    `-----END PGP MESSAGE-----				         end marker`
+    `-----END PGP MESSAGE-----				        end marker`
 
