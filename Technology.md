@@ -23,7 +23,7 @@ Plaintext format:
 
     `endOfFile								marker for plaintext end`
 
-    `r5sqMtC... Yg8Pj4Q==						          pad`
+    `r5sqMtC... Yg8Pj4Q==						        pad`
 
 Authenticated are the plaintext, the counter and the timestamp. In the notation of the bash script, the authentication of this message uses `sessionKey=doNotUseWeakPassphrases`
 
