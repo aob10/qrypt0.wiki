@@ -11,7 +11,7 @@ The plaintext is encrypted by GPG using an AES256 blockcipher and authenticated 
 
 Plaintext format: 
 
-`    b5dd2a982828d0590e3a95a70881ab5c523e9701cd162abe19f67cd5b549cdfa	HMAC authentication`
+    `b5dd2a982828d0590e3a95a70881ab5c523e9701cd162abe19f67cd5b549cdfa   HMAC authentication`
 
     `-07Oct13-09.14.00							timestamp		
 	`
@@ -30,7 +30,11 @@ Authenticated are the plaintext, the counter and the timestamp. In the notation 
 
 Ciphertext format:
 
------BEGIN PGP MESSAGE-----				                starting marker
-jA0ECQMK... 						                ciphertext
-... =YksV
------END PGP MESSAGE-----				                end marker
+    `-----BEGIN PGP MESSAGE-----				        starting marker`
+
+    `jA0ECQMK... 						        cipher text`
+
+    `... =YksV                                                           `
+
+    `-----END PGP MESSAGE-----				                end marker`
+
